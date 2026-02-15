@@ -5,13 +5,13 @@ Java + Spring Boot + React + Next.js + PostgreSQL full-stack reference project f
 ## Screenshots
 
 ### Home
-![Home](screenshots/home.png)
+![Home](Screenshots/home.png)
 
 ### Create User
-![Create User](screenshots/create-user.png)
+![Create User](Screenshots/create-user.png)
 
 ### Matches
-![Matches](screenshots/matches.png)
+![Matches](Screenshots/matches.png)
 
 ---
 
