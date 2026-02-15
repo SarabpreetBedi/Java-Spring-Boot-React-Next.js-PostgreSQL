@@ -4,11 +4,14 @@ Java + Spring Boot + React + Next.js + PostgreSQL full-stack reference project f
 
 ## Screenshots
 
-| Home | Create User | Matches |
-|------|-------------|---------|
-| ![Home](screenshots/home.png) | ![Create User](screenshots/create-user.png) | ![Matches](screenshots/matches.png) |
+### Home
+![Home](screenshots/home.png)
 
-*Add your screenshots to the `screenshots/` folder: `home.png`, `create-user.png`, `matches.png`*
+### Create User
+![Create User](screenshots/create-user.png)
+
+### Matches
+![Matches](screenshots/matches.png)
 
 ---
 
@@ -105,40 +108,6 @@ npm run dev
 ### Open the App
 
 Visit **http://localhost:3000** and create users, view matches, and compatibility scores.
-
----
-
-## GitHub Setup
-
-### 1. Create a New Repository
-
-1. Go to [github.com](https://github.com/) → **New repository**
-2. Name: `matchmaking-fullstack` (or your choice)
-3. Do **not** initialize with README (you already have one)
-
-### 2. Push Your Code
-
-```powershell
-cd "e:\Java+Spring Boot+React+Next.js+PostgreSQL"
-git init
-git add .
-git commit -m "Initial commit: Matchmaking full-stack project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/matchmaking-fullstack.git
-git push -u origin main
-```
-
-### 3. Add Screenshots
-
-1. Take screenshots of the app (home, create user, matches).
-2. Save as `home.png`, `create-user.png`, `matches.png` in `screenshots/`
-3. Commit and push:
-
-   ```powershell
-   git add screenshots/
-   git commit -m "Add app screenshots"
-   git push
-   ```
 
 ---
 
