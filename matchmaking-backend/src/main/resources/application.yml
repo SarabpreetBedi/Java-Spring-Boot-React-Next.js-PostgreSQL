@@ -1,0 +1,34 @@
+app:
+  cors:
+    allowed-origins: http://localhost:3000,http://localhost:3001,http://localhost:3002,http://localhost:3003,http://localhost:3004,http://localhost:3005,http://127.0.0.1:3000,http://127.0.0.1:3001,http://127.0.0.1:3002,http://127.0.0.1:3003,http://127.0.0.1:3004,http://127.0.0.1:3005
+
+spring:
+  application:
+    name: matchmaking-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/matchmaking
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+    hikari:
+      maximum-pool-size: 20
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+matchmaking:
+  compatibility:
+    weights:
+      psychological: 0.25
+      values: 0.25
+      lifestyle: 0.20
+      interests: 0.20
+      astrology: 0.10
+    cache:
+      enabled: true
+      ttl-seconds: 3600
+    top-matches-limit: 50
